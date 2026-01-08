@@ -1,0 +1,474 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:34:34 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Nov  6 22:04:15 2025
+# Process ID         : 3623892
+# Current directory  : /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.runs/synth_1
+# Command line       : vivado -log ChipInterface.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source ChipInterface.tcl
+# Log file           : /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.runs/synth_1/ChipInterface.vds
+# Journal file       : /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.runs/synth_1/vivado.jou
+# Running On         : hh-1305-26.lan.local.cmu.edu
+# Platform           : RedHatEnterprise
+# Operating System   : Red Hat Enterprise Linux release 8.10 (Ootpa)
+# Processor Detail   : 12th Gen Intel(R) Core(TM) i7-12700
+# CPU Frequency      : 2100.000 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 20
+# Host memory        : 33109 MB
+# Swap memory        : 17179 MB
+# Total Virtual      : 50289 MB
+# Available Virtual  : 29498 MB
+#-----------------------------------------------------------
+source ChipInterface.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/hdmi_tx_1.0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/afs/ece.cmu.edu/support/xilinx/xilinx.release/Vivado-2024.2/Vivado/2024.2/data/ip'.
+Command: read_checkpoint -auto_incremental -incremental /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.srcs/utils_1/imports/synth_1/ChipInterface.dcp
+INFO: [Vivado 12-5825] Read reference checkpoint from /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.srcs/utils_1/imports/synth_1/ChipInterface.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top ChipInterface -part xc7s50csga324-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7s50'
+INFO: [Device 21-403] Loading part xc7s50csga324-1
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 3624039
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 2145.539 ; gain = 419.711 ; free physical = 1157 ; free virtual = 26906
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ChipInterface' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/PongChipInterface.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'clk_wiz_0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.runs/synth_1/.Xil/Vivado-3623892-hh-1305-26.lan.local.cmu.edu/realtime/clk_wiz_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'clk_wiz_0' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.runs/synth_1/.Xil/Vivado-3623892-hh-1305-26.lan.local.cmu.edu/realtime/clk_wiz_0_stub.v:6]
+INFO: [Synth 8-6157] synthesizing module 'pong_game' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:297]
+INFO: [Synth 8-6157] synthesizing module 'vga' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/vga.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'Comparator' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:5]
+	Parameter WIDTH bound to: 11 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Comparator' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'Counter' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:130]
+	Parameter WIDTH bound to: 11 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Counter' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:130]
+INFO: [Synth 8-6157] synthesizing module 'Comparator__parameterized0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:5]
+	Parameter WIDTH bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Comparator__parameterized0' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'Counter__parameterized0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:130]
+	Parameter WIDTH bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Counter__parameterized0' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:130]
+INFO: [Synth 8-6157] synthesizing module 'RangeCheck' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:258]
+	Parameter WIDTH bound to: 11 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'RangeCheck' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:258]
+INFO: [Synth 8-6157] synthesizing module 'OffsetCheck' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:270]
+	Parameter WIDTH bound to: 11 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'Adder' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:28]
+	Parameter WIDTH bound to: 11 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Adder' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:28]
+INFO: [Synth 8-6155] done synthesizing module 'OffsetCheck' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:270]
+INFO: [Synth 8-6157] synthesizing module 'Subtracter' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:41]
+	Parameter WIDTH bound to: 11 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Subtracter' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:41]
+WARNING: [Synth 8-689] width (10) of port connection 'diff' does not match port width (11) of module 'Subtracter' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/vga.sv:92]
+INFO: [Synth 8-6157] synthesizing module 'RangeCheck__parameterized0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:258]
+	Parameter WIDTH bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'RangeCheck__parameterized0' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:258]
+INFO: [Synth 8-6157] synthesizing module 'OffsetCheck__parameterized0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:270]
+	Parameter WIDTH bound to: 10 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'Adder__parameterized0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:28]
+	Parameter WIDTH bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Adder__parameterized0' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:28]
+INFO: [Synth 8-6155] done synthesizing module 'OffsetCheck__parameterized0' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:270]
+INFO: [Synth 8-6157] synthesizing module 'Subtracter__parameterized0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:41]
+	Parameter WIDTH bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Subtracter__parameterized0' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:41]
+INFO: [Synth 8-6155] done synthesizing module 'vga' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/vga.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'Counter__parameterized1' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:130]
+	Parameter WIDTH bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Counter__parameterized1' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:130]
+INFO: [Synth 8-6157] synthesizing module 'paddle' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:5]
+	Parameter X_POS bound to: 10'b0000101000 
+INFO: [Synth 8-6157] synthesizing module 'Register' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:112]
+	Parameter WIDTH bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Register' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:112]
+WARNING: [Synth 8-689] width (32) of port connection 'high' does not match port width (10) of module 'RangeCheck__parameterized0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:111]
+INFO: [Synth 8-6155] done synthesizing module 'paddle' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'paddle__parameterized0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:5]
+	Parameter X_POS bound to: 10'b1011110101 
+WARNING: [Synth 8-689] width (32) of port connection 'high' does not match port width (10) of module 'RangeCheck__parameterized0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:111]
+INFO: [Synth 8-6155] done synthesizing module 'paddle__parameterized0' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:5]
+INFO: [Synth 8-6157] synthesizing module 'ball' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:124]
+INFO: [Synth 8-6157] synthesizing module 'Mux2to1' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:64]
+	Parameter WIDTH bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Mux2to1' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:64]
+INFO: [Synth 8-6157] synthesizing module 'Mux2to1__parameterized0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:64]
+	Parameter WIDTH bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Mux2to1__parameterized0' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:64]
+INFO: [Synth 8-6157] synthesizing module 'Register__parameterized0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:112]
+	Parameter WIDTH bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'Register__parameterized0' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/components.sv:112]
+INFO: [Synth 8-6155] done synthesizing module 'ball' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:124]
+WARNING: [Synth 8-689] width (32) of port connection 'high' does not match port width (10) of module 'RangeCheck__parameterized0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:546]
+WARNING: [Synth 8-689] width (32) of port connection 'high' does not match port width (10) of module 'RangeCheck__parameterized0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:552]
+INFO: [Synth 8-6155] done synthesizing module 'pong_game' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:297]
+WARNING: [Synth 8-689] width (9) of port connection 'red' does not match port width (8) of module 'pong_game' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/PongChipInterface.sv:38]
+WARNING: [Synth 8-689] width (9) of port connection 'green' does not match port width (8) of module 'pong_game' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/PongChipInterface.sv:38]
+WARNING: [Synth 8-689] width (9) of port connection 'blue' does not match port width (8) of module 'pong_game' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/PongChipInterface.sv:38]
+INFO: [Synth 8-6157] synthesizing module 'EightSevenSegmentDisplays' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/seven_segment.sv:15]
+INFO: [Synth 8-6157] synthesizing module 'SevenSegmentDisplay' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/seven_segment.sv:159]
+INFO: [Synth 8-6157] synthesizing module 'HextoSevenSegment' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/seven_segment.sv:191]
+INFO: [Synth 8-294] found qualifier unique on case statement: implementing as parallel_case [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/seven_segment.sv:196]
+INFO: [Synth 8-6155] done synthesizing module 'HextoSevenSegment' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/seven_segment.sv:191]
+INFO: [Synth 8-6155] done synthesizing module 'SevenSegmentDisplay' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/seven_segment.sv:159]
+INFO: [Synth 8-6157] synthesizing module 'SSDCounter' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/seven_segment.sv:132]
+	Parameter WIDTH bound to: 17 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'SSDCounter' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/seven_segment.sv:132]
+INFO: [Synth 8-6157] synthesizing module 'SSDCounter__parameterized0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/seven_segment.sv:132]
+	Parameter WIDTH bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'SSDCounter__parameterized0' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/seven_segment.sv:132]
+INFO: [Synth 8-6157] synthesizing module 'OneColdDecoder' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/seven_segment.sv:118]
+	Parameter NUM_OUTPUTS bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'OneColdDecoder' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/seven_segment.sv:118]
+INFO: [Synth 8-6155] done synthesizing module 'EightSevenSegmentDisplays' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/seven_segment.sv:15]
+WARNING: [Synth 8-689] width (8) of port connection 'HEX4' does not match port width (4) of module 'EightSevenSegmentDisplays' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/PongChipInterface.sv:56]
+WARNING: [Synth 8-689] width (8) of port connection 'HEX0' does not match port width (4) of module 'EightSevenSegmentDisplays' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/PongChipInterface.sv:60]
+WARNING: [Synth 8-689] width (1) of port connection 'blank' does not match port width (8) of module 'EightSevenSegmentDisplays' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/PongChipInterface.sv:52]
+INFO: [Synth 8-6157] synthesizing module 'hdmi_tx_0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.runs/synth_1/.Xil/Vivado-3623892-hh-1305-26.lan.local.cmu.edu/realtime/hdmi_tx_0_stub.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'hdmi_tx_0' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.runs/synth_1/.Xil/Vivado-3623892-hh-1305-26.lan.local.cmu.edu/realtime/hdmi_tx_0_stub.v:6]
+WARNING: [Synth 8-689] width (9) of port connection 'red' does not match port width (8) of module 'hdmi_tx_0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/PongChipInterface.sv:79]
+WARNING: [Synth 8-689] width (9) of port connection 'green' does not match port width (8) of module 'hdmi_tx_0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/PongChipInterface.sv:80]
+WARNING: [Synth 8-689] width (9) of port connection 'blue' does not match port width (8) of module 'hdmi_tx_0' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/PongChipInterface.sv:81]
+INFO: [Synth 8-6155] done synthesizing module 'ChipInterface' (0#1) [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/PongChipInterface.sv:5]
+WARNING: [Synth 8-87] always_comb on 'is_playing_reg' did not result in combinational logic [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:437]
+WARNING: [Synth 8-87] always_comb on 'hold_reg' did not result in combinational logic [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:438]
+WARNING: [Synth 8-87] always_comb on 'start_reg' did not result in combinational logic [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:367]
+WARNING: [Synth 8-87] always_comb on 'hard_reg' did not result in combinational logic [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:440]
+WARNING: [Synth 8-87] always_comb on 'ai_reg' did not result in combinational logic [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:409]
+WARNING: [Synth 8-7129] Port reset in module ball is either unconnected or has no load
+WARNING: [Synth 8-7129] Port score_event in module ball is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[13] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[12] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[11] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[9] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[8] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[7] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[6] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[5] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[4] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[3] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[2] in module ChipInterface is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2222.508 ; gain = 496.680 ; free physical = 1060 ; free virtual = 26811
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2240.320 ; gain = 514.492 ; free physical = 1056 ; free virtual = 26806
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2240.320 ; gain = 514.492 ; free physical = 1056 ; free virtual = 26806
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2240.320 ; gain = 0.000 ; free physical = 1055 ; free virtual = 26806
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'clk_wiz'
+Finished Parsing XDC File [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc] for cell 'clk_wiz'
+Parsing XDC File [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc] for cell 'vga_to_hdmi'
+Finished Parsing XDC File [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc] for cell 'vga_to_hdmi'
+Parsing XDC File [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc]
+WARNING: [Vivado 12-507] No nets matched 'BTN_IBUF[3]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:6]
+WARNING: [Vivado 12-584] No ports matched 'LD[0]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:31]
+WARNING: [Vivado 12-584] No ports matched 'LD[1]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:32]
+WARNING: [Vivado 12-584] No ports matched 'LD[2]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:33]
+WARNING: [Vivado 12-584] No ports matched 'LD[3]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:34]
+WARNING: [Vivado 12-584] No ports matched 'LD[4]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:35]
+WARNING: [Vivado 12-584] No ports matched 'LD[5]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:36]
+WARNING: [Vivado 12-584] No ports matched 'LD[6]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:37]
+WARNING: [Vivado 12-584] No ports matched 'LD[7]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:38]
+WARNING: [Vivado 12-584] No ports matched 'LD[8]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:39]
+WARNING: [Vivado 12-584] No ports matched 'LD[9]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:40]
+WARNING: [Vivado 12-584] No ports matched 'LD[10]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:41]
+WARNING: [Vivado 12-584] No ports matched 'LD[11]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:42]
+WARNING: [Vivado 12-584] No ports matched 'LD[12]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:43]
+WARNING: [Vivado 12-584] No ports matched 'LD[13]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:44]
+WARNING: [Vivado 12-584] No ports matched 'LD[14]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:45]
+WARNING: [Vivado 12-584] No ports matched 'LD[15]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:46]
+WARNING: [Vivado 12-584] No ports matched 'RGB0[0]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:55]
+WARNING: [Vivado 12-584] No ports matched 'RGB0[1]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:56]
+WARNING: [Vivado 12-584] No ports matched 'RGB0[2]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:57]
+WARNING: [Vivado 12-584] No ports matched 'RGB1[0]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:58]
+WARNING: [Vivado 12-584] No ports matched 'RGB1[1]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:59]
+WARNING: [Vivado 12-584] No ports matched 'RGB1[2]'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:60]
+WARNING: [Vivado 12-584] No ports matched 'UART_rxd'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:91]
+WARNING: [Vivado 12-584] No ports matched 'UART_txd'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:92]
+WARNING: [Vivado 12-584] No ports matched 'left_audio_out'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:107]
+WARNING: [Vivado 12-584] No ports matched 'right_audio_out'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:108]
+WARNING: [Vivado 12-584] No ports matched 'ble_uart_tx'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:111]
+WARNING: [Vivado 12-584] No ports matched 'ble_uart_rx'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:112]
+WARNING: [Vivado 12-584] No ports matched 'ble_uart_rts'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:113]
+WARNING: [Vivado 12-584] No ports matched 'ble_uart_cts'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:114]
+WARNING: [Vivado 12-584] No ports matched 'servo0'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:117]
+WARNING: [Vivado 12-584] No ports matched 'servo1'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:118]
+WARNING: [Vivado 12-584] No ports matched 'servo2'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:119]
+WARNING: [Vivado 12-584] No ports matched 'servo3'. [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc:120]
+Finished Parsing XDC File [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc]
+WARNING: [Project 1-498] One or more constraints failed evaluation while reading constraint file [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc] and the design contains unresolved black boxes. These constraints will be read post-synthesis (as long as their source constraint file is marked as used_in_implementation) and should be applied correctly then. You should review the constraints listed in the file [.Xil/ChipInterface_propImpl.xdc] and check the run log file to verify that these constraints were correctly applied.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/afs/ece.cmu.edu/class/ee240/Boolean240.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ChipInterface_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/ChipInterface_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2376.066 ; gain = 0.000 ; free physical = 1045 ; free virtual = 26796
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2376.066 ; gain = 0.000 ; free physical = 1047 ; free virtual = 26797
+INFO: [Designutils 20-5440] No compile time benefit to using incremental synthesis; A full resynthesis will be run
+INFO: [Designutils 20-4379] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2376.066 ; gain = 650.238 ; free physical = 1046 ; free virtual = 26796
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7s50csga324-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2384.070 ; gain = 658.242 ; free physical = 1046 ; free virtual = 26796
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property IO_BUFFER_TYPE = NONE for CLOCK_100. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc, line 4).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for CLOCK_100. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/clk_wiz_0/clk_wiz_0/clk_wiz_0_in_context.xdc, line 5).
+Applied set_property IO_BUFFER_TYPE = NONE for hdmi_clk_n. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 1).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for hdmi_clk_n. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 2).
+Applied set_property IO_BUFFER_TYPE = NONE for hdmi_clk_p. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 3).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for hdmi_clk_p. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 4).
+Applied set_property IO_BUFFER_TYPE = NONE for hdmi_tx_n[0]. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 5).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for hdmi_tx_n[0]. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 6).
+Applied set_property IO_BUFFER_TYPE = NONE for hdmi_tx_n[1]. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 7).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for hdmi_tx_n[1]. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 8).
+Applied set_property IO_BUFFER_TYPE = NONE for hdmi_tx_n[2]. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 9).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for hdmi_tx_n[2]. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 10).
+Applied set_property IO_BUFFER_TYPE = NONE for hdmi_tx_p[0]. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 11).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for hdmi_tx_p[0]. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 12).
+Applied set_property IO_BUFFER_TYPE = NONE for hdmi_tx_p[1]. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 13).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for hdmi_tx_p[1]. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 14).
+Applied set_property IO_BUFFER_TYPE = NONE for hdmi_tx_p[2]. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 15).
+Applied set_property CLOCK_BUFFER_TYPE = NONE for hdmi_tx_p[2]. (constraint file  /afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.gen/sources_1/ip/hdmi_tx_0/hdmi_tx_0/hdmi_tx_0_in_context.xdc, line 16).
+Applied set_property KEEP_HIERARCHY = SOFT for clk_wiz. (constraint file  auto generated constraint).
+Applied set_property KEEP_HIERARCHY = SOFT for vga_to_hdmi. (constraint file  auto generated constraint).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2384.070 ; gain = 658.242 ; free physical = 1046 ; free virtual = 26796
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'currState_reg' in module 'pong_game'
+WARNING: [Synth 8-327] inferring latch for variable 'hard_reg' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:440]
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                   START |                            00001 |                              000
+                 AI_MODE |                            00010 |                              100
+          WAIT_FOR_SERVE |                            00100 |                              001
+                 PLAYING |                            01000 |                              010
+               HARD_MODE |                            10000 |                              011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'currState_reg' using encoding 'one-hot' in module 'pong_game'
+WARNING: [Synth 8-327] inferring latch for variable 'is_playing_reg' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:437]
+WARNING: [Synth 8-327] inferring latch for variable 'hold_reg' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:438]
+WARNING: [Synth 8-327] inferring latch for variable 'ai_reg' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:409]
+WARNING: [Synth 8-327] inferring latch for variable 'start_reg' [/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong.sv:367]
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:07 ; elapsed = 00:00:07 . Memory (MB): peak = 2384.070 ; gain = 658.242 ; free physical = 1044 ; free virtual = 26796
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   12 Bit       Adders := 1     
+	   4 Input   12 Bit       Adders := 1     
+	   2 Input   11 Bit       Adders := 8     
+	   3 Input   11 Bit       Adders := 5     
+	   4 Input   11 Bit       Adders := 5     
+	   2 Input   10 Bit       Adders := 5     
+	   2 Input    8 Bit       Adders := 2     
+	   2 Input    2 Bit       Adders := 1     
++---Registers : 
+	               11 Bit    Registers := 1     
+	               10 Bit    Registers := 5     
+	                8 Bit    Registers := 2     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 3     
++---Muxes : 
+	   2 Input   11 Bit        Muxes := 1     
+	   2 Input   10 Bit        Muxes := 27    
+	   2 Input    8 Bit        Muxes := 16    
+	   5 Input    8 Bit        Muxes := 1     
+	   4 Input    8 Bit        Muxes := 2     
+	   5 Input    5 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 9     
+	   2 Input    2 Bit        Muxes := 5     
+	   2 Input    1 Bit        Muxes := 24    
+	   5 Input    1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 120 (col length:60)
+BRAMs: 150 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+WARNING: [Synth 8-7129] Port reset in module ball is either unconnected or has no load
+WARNING: [Synth 8-7129] Port score_event in module ball is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[13] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[12] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[11] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[9] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[8] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[7] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[6] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[5] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[4] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[3] in module ChipInterface is either unconnected or has no load
+WARNING: [Synth 8-7129] Port SW[2] in module ChipInterface is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2384.070 ; gain = 658.242 ; free physical = 1022 ; free virtual = 26783
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2415.070 ; gain = 689.242 ; free physical = 928 ; free virtual = 26690
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2464.281 ; gain = 738.453 ; free physical = 879 ; free virtual = 26640
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2472.289 ; gain = 746.461 ; free physical = 871 ; free virtual = 26633
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2608.102 ; gain = 882.273 ; free physical = 757 ; free virtual = 26519
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2608.102 ; gain = 882.273 ; free physical = 756 ; free virtual = 26518
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:13 ; elapsed = 00:00:15 . Memory (MB): peak = 2608.102 ; gain = 882.273 ; free physical = 756 ; free virtual = 26518
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2608.102 ; gain = 882.273 ; free physical = 756 ; free virtual = 26518
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2608.102 ; gain = 882.273 ; free physical = 756 ; free virtual = 26518
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2608.102 ; gain = 882.273 ; free physical = 756 ; free virtual = 26518
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------+----------+
+|      |BlackBox name |Instances |
++------+--------------+----------+
+|1     |clk_wiz_0     |         1|
+|2     |hdmi_tx_0     |         1|
++------+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |clk_wiz |     1|
+|2     |hdmi_tx |     1|
+|3     |CARRY4  |    67|
+|4     |LUT1    |    18|
+|5     |LUT2    |   117|
+|6     |LUT3    |    30|
+|7     |LUT4    |   105|
+|8     |LUT5    |    61|
+|9     |LUT6    |   173|
+|10    |FDCE    |    19|
+|11    |FDRE    |    76|
+|12    |FDSE    |     1|
+|13    |LD      |     5|
+|14    |IBUF    |     9|
+|15    |OBUF    |    24|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2608.102 ; gain = 882.273 ; free physical = 756 ; free virtual = 26518
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 19 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:13 ; elapsed = 00:00:14 . Memory (MB): peak = 2608.102 ; gain = 746.527 ; free physical = 756 ; free virtual = 26518
+Synthesis Optimization Complete : Time (s): cpu = 00:00:14 ; elapsed = 00:00:15 . Memory (MB): peak = 2608.109 ; gain = 882.273 ; free physical = 756 ; free virtual = 26517
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2608.109 ; gain = 0.000 ; free physical = 921 ; free virtual = 26683
+INFO: [Netlist 29-17] Analyzing 72 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-140] Inserted 1 IBUFs to IO ports without IO buffers.
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2664.129 ; gain = 0.000 ; free physical = 921 ; free virtual = 26682
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 5 instances were transformed.
+  LD => LDCE: 5 instances
+
+Synth Design complete | Checksum: 5b96c5ed
+INFO: [Common 17-83] Releasing license: Synthesis
+90 Infos, 87 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:18 ; elapsed = 00:00:18 . Memory (MB): peak = 2664.129 ; gain = 1112.734 ; free physical = 921 ; free virtual = 26682
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1622.906; main = 1622.906; forked = 221.022
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3322.574; main = 2664.133; forked = 938.500
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2688.141 ; gain = 0.000 ; free physical = 920 ; free virtual = 26682
+INFO: [Common 17-1381] The checkpoint '/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4/pong/pong.runs/synth_1/ChipInterface.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file ChipInterface_utilization_synth.rpt -pb ChipInterface_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Nov  6 22:04:47 2025...

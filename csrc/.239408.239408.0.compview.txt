@@ -1,0 +1,7 @@
+Command exited with non-zero status 255
+{"vcs1":{"timestamp_begin":1762216878.805060787, "rt":14.38, "ut":0.15, "st":0.48}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1762216877.489909618}
+{"VCS_COMP_START_TIME": 1762216877.489909618}
+{"VCS_COMP_END_TIME": 1762216893.346023691}
+{"VCS_USER_OPTIONS": "-sverilog -debug pong.sv components.sv"}
+{"vcs1": {"peak_mem": 239617}}

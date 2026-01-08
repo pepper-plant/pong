@@ -1,0 +1,89 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.2 (lin64) Build 5239630 Fri Nov 08 22:34:34 MST 2024
+| Date         : Thu Nov  6 22:05:15 2025
+| Host         : hh-1305-26.lan.local.cmu.edu running 64-bit Red Hat Enterprise Linux release 8.10 (Ootpa)
+| Command      : report_control_sets -verbose -file ChipInterface_control_sets_placed.rpt
+| Design       : ChipInterface
+| Device       : xc7s50
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    11 |
+|    Minimum number of control sets                        |    11 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    50 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    11 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     3 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     4 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     4 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |              93 |           30 |
+| No           | No                    | Yes                    |              61 |           23 |
+| No           | Yes                   | No                     |              11 |            4 |
+| Yes          | No                    | No                     |              11 |            6 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |              54 |           27 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++-----------------------------+-------------------------------------------------+-----------------------------------------------+------------------+----------------+--------------+
+|         Clock Signal        |                  Enable Signal                  |                Set/Reset Signal               | Slice Load Count | Bel Load Count | Bels / Slice |
++-----------------------------+-------------------------------------------------+-----------------------------------------------+------------------+----------------+--------------+
+|  clk_wiz/inst/clk_out1      | pong_inst/ball_inst/store_ball_x/Q_reg[3]_1     | pong_inst/start                               |                2 |              4 |         2.00 |
+|  clk_wiz/inst/clk_out1      | pong_inst/ball_inst/store_ball_x/left_scored    | pong_inst/start                               |                2 |              4 |         2.00 |
+|  pong_inst/hard_reg_i_1_n_0 |                                                 |                                               |                2 |              5 |         2.50 |
+|  clk_wiz/inst/clk_out1      | pong_inst/vga_inst/h_counter_inst/E[0]          | pong_inst/vga_inst/v_counter_inst/clear0      |                4 |             10 |         2.50 |
+|  clk_wiz/inst/clk_out1      |                                                 | pong_inst/vga_inst/h_counter_inst/clear01_out |                4 |             11 |         2.75 |
+|  clk_wiz/inst/clk_out1      | pong_inst/vga_inst/v_counter_inst/Q_reg[7]_6    |                                               |                6 |             11 |         1.83 |
+|  clk_wiz/inst/clk_out1      | pong_inst/vga_inst/v_counter_inst/Q_reg[7]_6    | pong_inst/vga_inst/v_counter_inst/Q_reg[7]_7  |                6 |             11 |         1.83 |
+|  CLOCK_100_IBUF             |                                                 | BTN_IBUF[0]                                   |                6 |             19 |         3.17 |
+|  clk_wiz/inst/clk_out1      | pong_inst/vga_inst/v_counter_inst/Q_reg[7]_8[0] | BTN_IBUF[0]                                   |               13 |             25 |         1.92 |
+|  clk_wiz/inst/clk_out1      |                                                 | vga_to_hdmi/inst/encr/AR[0]                   |               17 |             42 |         2.47 |
+|  clk_wiz/inst/clk_out1      |                                                 |                                               |               31 |            115 |         3.71 |
++-----------------------------+-------------------------------------------------+-----------------------------------------------+------------------+----------------+--------------+
+
+

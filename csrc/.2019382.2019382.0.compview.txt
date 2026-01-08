@@ -1,0 +1,9 @@
+{"vcs1":{"timestamp_begin":1761610297.639380795, "rt":3.68, "ut":0.42, "st":1.01}}
+{"vcselab":{"timestamp_begin":1761610301.483673356, "rt":7.13, "ut":0.51, "st":0.73}}
+{"link":{"timestamp_begin":1761610308.734684016, "rt":6.90, "ut":0.20, "st":5.96}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1761610296.881019343}
+{"VCS_COMP_START_TIME": 1761610296.881019343}
+{"VCS_COMP_END_TIME": 1761610315.781954204}
+{"VCS_USER_OPTIONS": "-sverilog -debug vga.sv components.sv"}
+{"vcs1": {"peak_mem": 2019596}}
+{"stitch_vcselab": {"peak_mem": 2019704}}

@@ -1,0 +1,16 @@
+rc file Version 1.0
+
+[Design]
+COMPILE_PATH=/afs/andrew.cmu.edu/usr21/abahri/private/18240/lab4
+VCS_HOME=/afs/ece.cmu.edu/support/synopsys/synopsys.release/T-Foundation/vcs/T-2022.06
+VERDI_HOME=
+SystemC=FALSE
+UUM=FALSE
+KDB=FALSE
+USE_NOVAS_HOME=FALSE
+COSIM=FALSE
+TOP=Synchronizer Comparator_test MagComp_test Adder_test Subtracter_test Multiplexer_test Mux2to1_test Decoder_test DFlipFlop_test Register_test Counter_test ShiftRegisterSIPO_test ShiftRegisterPIPO_test BarrelShiftRegister_test Memory_test RangeCheck_test OffsetCheck_test test_pattern_generator ChipInterface 
+
+[Value]
+WREALX=ffff534e50535f58
+WREALZ=ffff534e50535f5a

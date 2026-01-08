@@ -1,0 +1,7 @@
+Command exited with non-zero status 255
+{"vcs1":{"timestamp_begin":1761700808.513889840, "rt":0.42, "ut":0.16, "st":0.08}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1761700807.649749675}
+{"VCS_COMP_START_TIME": 1761700807.649749675}
+{"VCS_COMP_END_TIME": 1761700809.102379459}
+{"VCS_USER_OPTIONS": "-sverilog -debug ChipInterface.sv vga.sv components.sv pong/"}
+{"vcs1": {"peak_mem": 3608325}}

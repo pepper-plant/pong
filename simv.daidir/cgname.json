@@ -1,0 +1,80 @@
+{
+    "std": [
+        "std",
+        "reYIK",
+        "module",
+        1
+    ],
+    "pong_game": [
+        "pong_game",
+        "R1CLq",
+        "module",
+        2
+    ],
+    "MagComp": [
+        "MagComp",
+        "vaLRj",
+        "module",
+        3
+    ],
+    "Multiplexer": [
+        "Multiplexer",
+        "UxyT3",
+        "module",
+        4
+    ],
+    "Decoder": [
+        "Decoder",
+        "t8TcA",
+        "module",
+        6
+    ],
+    "ShiftRegisterSIPO": [
+        "ShiftRegisterSIPO",
+        "QtqVB",
+        "module",
+        8
+    ],
+    "ShiftRegisterPIPO": [
+        "ShiftRegisterPIPO",
+        "w133T",
+        "module",
+        9
+    ],
+    "BarrelShiftRegister": [
+        "BarrelShiftRegister",
+        "ts568",
+        "module",
+        10
+    ],
+    "Synchronizer": [
+        "Synchronizer",
+        "mLbx7",
+        "module",
+        11
+    ],
+    "BusDriver": [
+        "BusDriver",
+        "Bt4nZ",
+        "module",
+        12
+    ],
+    "Memory": [
+        "Memory",
+        "f0K8C",
+        "module",
+        13
+    ],
+    "test_pattern_generator": [
+        "test_pattern_generator",
+        "tFwgM",
+        "module",
+        20
+    ],
+    "...MASTER...": [
+        "SIM",
+        "amcQw",
+        "module",
+        14
+    ]
+}
